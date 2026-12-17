@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><title>Dumma’s garden has moved</title>
+<link rel="canonical" href="https://anieshak.github.io/dumma/"></head>
+<body><main><h1>Dumma’s garden has moved</h1><p><a id="destination" href="https://anieshak.github.io/dumma/">Continue to Dumma</a></p></main>
+<script>
+const next = new URL("/dumma/", "https://anieshak.github.io");
+next.search = location.search;
+next.hash = location.hash;
+if (location.hash === '#story') { next.pathname = '/dumma/story.html'; next.hash = ''; }
+document.getElementById('destination').href = next.href;
+fetch(next.href, {method: 'HEAD', cache: 'no-store'}).then(r => {
+  if (r.ok) location.replace(next.href);
+  else throw new Error('Dumma’s new page is not available yet.');
+}).catch(() => {
+  const a = document.getElementById('destination');
+  a.href = 'https://github.com/anieshak/dumma-desktop-pet#readme';
+  a.textContent = 'Visit Dumma on GitHub';
+});
+</script></body></html>
