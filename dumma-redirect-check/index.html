@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><title>Dumma’s link check</title>
+<link rel="canonical" href="https://anieshak.github.io/dumma-desktop-pet/"></head>
+<body><main><h1>Dumma’s link check</h1><p><a id="destination" href="https://anieshak.github.io/dumma-desktop-pet/">Continue to Dumma</a></p></main>
+<script>
+const next = new URL("/dumma-desktop-pet/", "https://anieshak.github.io");
+next.search = location.search;
+next.hash = location.hash;
+
+document.getElementById('destination').href = next.href;
+location.replace(next.href);
+</script></body></html>
